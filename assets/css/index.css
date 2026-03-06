@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 50px 300px;
+}
+
+/* briefly about me */
+
+.name {
+  font-size: 50px;
+  margin: 0;
+}
+
+.profession {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.contact-information {
+  display: flex;
+  gap: 100px;
+}
+
+.main-font {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.line {
+  width: 100%;
+  border: 1px solid black;
+}
+
+.heading2 {
+  margin: 0;
+  padding: 15px 0 5px 0;
+}
+
+/* experience */
