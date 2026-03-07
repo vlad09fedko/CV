@@ -1,10 +1,46 @@
 * {
   box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  margin: 50px 300px;
+  margin: 0;
+}
+
+/* header */
+
+header {
+  position: fixed;
+  width: 100%;
+  padding: 20px 300px;
+  margin-bottom: 10px;
+  justify-items: center;
+  background-color: lightgray;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.nav-link {
+  padding: 10px;
+  margin: 10px;
+  font-size: 17.5px;
+  border: 1px solid black;
+  border-radius: 25px;
+}
+
+.nav-link:hover {
+  background-color: rgb(235, 235, 235);
+  transition: 0.3s;
+}
+
+/* main */
+
+main {
+  padding: 75px 300px 0 300px;
 }
 
 /* briefly about me */
