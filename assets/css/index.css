@@ -41,7 +41,7 @@ body {
   border: 1px solid black;
 }
 
-.date-pets {
+.date-and-list {
   display: flex;
   gap: 50px;
 }
