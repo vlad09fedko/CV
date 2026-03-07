@@ -3,13 +3,14 @@
 }
 
 body {
+  font-family: Arial, sans-serif;
   margin: 50px 300px;
 }
 
 /* briefly about me */
 
 .name {
-  font-size: 50px;
+  font-size: 45px;
   margin: 0;
 }
 
@@ -20,7 +21,7 @@ body {
 
 .contact-information {
   display: flex;
-  gap: 100px;
+  gap: 125px;
 }
 
 .main-font {
@@ -28,14 +29,29 @@ body {
   margin: 15px 0;
 }
 
+/* pet projects */
+
+.name-section {
+  margin: 0;
+  padding: 15px 0 5px 0;
+}
+
 .line {
   width: 100%;
   border: 1px solid black;
 }
 
-.heading2 {
-  margin: 0;
-  padding: 15px 0 5px 0;
+.date-pets {
+  display: flex;
+  gap: 50px;
 }
 
-/* experience */
+.date {
+  font-size: 17px;
+  width: 145px;
+  text-align: center;
+}
+
+ul {
+  padding-left: 20px;
+}
