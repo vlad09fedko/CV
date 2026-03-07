@@ -73,7 +73,7 @@ main {
 }
 
 .line {
-  width: 100%;
+  width: 100vh;
   border: 1px solid black;
 }
 
@@ -116,4 +116,22 @@ ul {
 
 .to-top-img {
   width: 50px;
+}
+
+@media (max-width: 1800px) {
+  main {
+    padding: 75px 200px 0 200px;
+  }
+}
+
+@media (max-width: 1600px) {
+  main {
+    padding: 75px 100px 0 100px;
+  }
+}
+
+@media (max-width: 1400px) {
+  main {
+    padding: 75px 50px 0 50px;
+  }
 }
