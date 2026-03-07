@@ -29,7 +29,7 @@ body {
   margin: 15px 0;
 }
 
-/* pet projects */
+/* pet projects, education, skills */
 
 .name-section {
   margin: 0;
@@ -54,6 +54,10 @@ body {
 
 ul {
   padding-left: 20px;
+}
+
+.empty {
+  width: 145px;
 }
 
 /* to top button */
